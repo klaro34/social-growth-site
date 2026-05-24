@@ -1,0 +1,6 @@
+{
+  "name": "Boostify MA",
+  "description": "Premium social media growth and influence acceleration agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
